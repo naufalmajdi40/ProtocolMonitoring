@@ -6,7 +6,7 @@
 ![Mantine](https://img.shields.io/badge/Mantine-v7-339AF0?style=flat-square&logo=mantine&logoColor=white)
 ![Tailwind CSS](https://img.shields.io/badge/Tailwind_CSS-v4-06B6D4?style=flat-square&logo=tailwindcss&logoColor=white)
 
-**ProMon** adalah aplikasi desktop ringan dan responsif untuk memantau, menguji, serta menjembatani komunikasi jaringan TCP/IP dan perangkat serial (COM Port) secara *real-time*. Dikembangkan oleh **Asyik Studio** untuk kebutuhan *debugging* protokol industri, pengembangan IoT, dan integrasi perangkat keras.
+**ProMon** adalah aplikasi desktop ringan dan responsif untuk memantau, menguji, serta menjembatani komunikasi jaringan TCP/IP dan perangkat serial (COM Port) secara *real-time*. Dikembangkan oleh **naufalmajdi40** untuk kebutuhan *debugging* protokol industri, pengembangan IoT, dan integrasi perangkat keras.
 
 ---
 
